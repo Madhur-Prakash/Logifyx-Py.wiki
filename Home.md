@@ -14,4 +14,4 @@ Welcome to the Logifyx Wiki! This wiki provides a structured, easy-to-navigate s
 
 ---
 
-For a quick overview, see the [README](../README.md), visit the [PyPI page](https://pypi.org/project/logifyx/), or view the full documentation in the main repo at [https://github.com/Madhur-Prakash/Logifyx-Py](https://github.com/Madhur-Prakash/Logifyx-Py).
+For a quick overview, see the [README](https://github.com/Madhur-Prakash/Logifyx-Py/blob/main/README.md), visit the [PyPI page](https://pypi.org/project/logifyx/), or view the full documentation in the main repo at [https://github.com/Madhur-Prakash/Logifyx-Py](https://github.com/Madhur-Prakash/Logifyx-Py).
