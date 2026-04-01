@@ -15,7 +15,7 @@ pip install logifyx[kafka]
 ```
 
 - See the [PyPI page](https://pypi.org/project/logifyx/) for more details.
-- For a project overview, see the [README](../README.md).
+- For a project overview, see the [README](https://github.com/Madhur-Prakash/Logifyx-Py/blob/main/README.md) or the full documentation at [https://github.com/Madhur-Prakash/Logifyx-Py/blob/main/docs/](https://github.com/Madhur-Prakash/Logifyx-Py/blob/main/docs/).
 
 ## Basic Usage
 
@@ -26,4 +26,4 @@ log = Logifyx(name="myapp")
 log.info("Application started")
 ```
 
-For more advanced usage, see the [Configuration Guide](configuration.md).
+For more advanced usage, see the [Configuration Guide](https://github.com/Madhur-Prakash/Logifyx-Py/blob/main/docs/configuration.md).
