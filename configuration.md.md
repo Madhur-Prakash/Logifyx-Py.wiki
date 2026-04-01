@@ -12,4 +12,4 @@ from logifyx import Logifyx
 log = Logifyx(name="myapp", level="DEBUG", color=True)
 ```
 
-See the [Configuration Guide](../docs/configuration.md) for all options and examples.
+See the [Configuration Guide](https://github.com/Madhur-Prakash/Logifyx-Py/docs/configuration.md) for all options and examples.
